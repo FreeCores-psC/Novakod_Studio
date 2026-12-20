@@ -21,6 +21,13 @@
     "code": ""
   },
   {
+    "id": "LibraryItems",
+    "description": "Everything that can be found in a library",
+    "dependencies": "",
+    "location": "",
+    "code": ""
+  },
+  {
     "id": "terminalboxes",
     "description": "Draw boxes and lines on terminal",
     "dependencies": "",

@@ -2,53 +2,82 @@
   {
     "Id": "Learn_psC",
     "displayName": "Learn psC",
-    "Projects": [
+    "Chapters": [
+      {
+        "Id": "Preface",
+        "displayName": "Preface",
+        "Projects": [
+          {
+            "Id": "Introduction",
+            "displayName": "Introduction"
+          },
+          {
+            "Id": "HelloWorld",
+            "displayName": "Hello World!",
+            "howTo": "Type any char to display the Hello Novakod World message",
+            "SimulationMode": "Console",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          },
+          {
+            "Id": "Loopback",
+            "displayName": "Loopback",
+            "SimulationMode": "Console",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          }
+        ]
+      },
       {
         "Id": "Introduction",
-        "displayName": "Introduction"
+        "displayName": "Introduction",
+        "Projects": [
+          {
+            "Id": "Introduction",
+            "displayName": "Introduction"
+          },
+          {
+            "Id": "HelloWorld",
+            "displayName": "Hello World!",
+            "howTo": "Type any char to display the Hello Novakod World message",
+            "SimulationMode": "Console",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          },
+          {
+            "Id": "Loopback",
+            "displayName": "Loopback",
+            "SimulationMode": "Console",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          }
+        ]
       },
       {
-        "Id": "HelloWorld",
-        "displayName": "Hello World!",
-        "howTo": "Type any char to display the Hello Novakod World message",
-        "SimulationMode": "Console",
-        "N": "50000000",
-        "Libraries": [],
-        "Viewers": []
-      },
-      {
-        "Id": "Loopback",
-        "displayName": "Loopback",
-        "SimulationMode": "Console",
-        "N": "50000000",
-        "Libraries": [],
-        "Viewers": []
-      },
-      {
-        "Id": "Counter",
-        "displayName": "Counter",
-        "SimulationMode": "Console",
-        "N": "50000000",
-        "Libraries": [],
-        "Viewers": []
-      }
-    ]
-  },
-  {
-    "Id": "DE1SoC",
-    "displayName": "Terasic DE1SoC",
-    "Projects": [
-      {
-        "Id": "Howto",
-        "displayName": "How to?"
-      },
-      {
-        "Id": "Counter",
-        "displayName": "Counter",
-        "SimulationMode": "DE1SoC",
-        "N": "50000000",
-        "Libraries": [],
-        "Viewers": []
+        "Id": "Chapter1",
+        "displayName": "Chapter 1",
+        "Projects": [
+          {
+            "Id": "Counter",
+            "displayName": "Counter",
+            "SimulationMode": "Console",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          },
+          {
+            "Id": "CounterDE1SoC",
+            "displayName": "Counter DE1SoC",
+            "SimulationMode": "DE1SoC",
+            "N": "50000000",
+            "Libraries": [],
+            "Viewers": []
+          }
+        ]
       }
     ]
   },
@@ -105,4 +134,3 @@
     ]
   }
 ]
- 

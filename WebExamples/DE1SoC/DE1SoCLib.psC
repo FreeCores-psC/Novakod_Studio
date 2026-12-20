@@ -1,4 +1,0 @@
-library DE1SoC
-{
-
-}
