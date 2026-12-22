@@ -50,10 +50,7 @@ component main(
         uint:5 i;
     
         // Working memory, simulates CPU memory        
-        ubyte memory 
-        {
-            sHelloWorld[22]
-        };
+        ubyte sHelloWorld[22];
         
         //=====================================
         //    ARDUINO setup() function
