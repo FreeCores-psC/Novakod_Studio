@@ -1,35 +1,26 @@
 [
   {
+    "Id": "SplashScreen",
+    "displayName": "Splash Screen",
+    "Projects": [
+      {
+        "Id": "Console",
+        "displayName": "Console"
+      },
+      {
+        "Id": "Board",
+        "displayName": "Board"
+      },
+      {
+        "Id": "Wave",
+        "displayName": "Wave"
+      }
+    ]
+  },
+  {
     "Id": "Learn_psC",
     "displayName": "Learn psC",
     "Chapters": [
-      {
-        "Id": "Preface",
-        "displayName": "Preface",
-        "Projects": [
-          {
-            "Id": "Introduction",
-            "displayName": "Introduction"
-          },
-          {
-            "Id": "HelloWorld",
-            "displayName": "Hello World!",
-            "howTo": "Type any char to display the Hello Novakod World message",
-            "SimulationMode": "Console",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
-          },
-          {
-            "Id": "Loopback",
-            "displayName": "Loopback",
-            "SimulationMode": "Console",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
-          }
-        ]
-      },
       {
         "Id": "Introduction",
         "displayName": "Introduction",
@@ -40,20 +31,11 @@
           },
           {
             "Id": "HelloWorld",
-            "displayName": "Hello World!",
-            "howTo": "Type any char to display the Hello Novakod World message",
-            "SimulationMode": "Console",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
+            "displayName": "Hello World!"
           },
           {
             "Id": "Loopback",
-            "displayName": "Loopback",
-            "SimulationMode": "Console",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
+            "displayName": "Loopback"
           }
         ]
       },
@@ -63,19 +45,11 @@
         "Projects": [
           {
             "Id": "Counter",
-            "displayName": "Counter",
-            "SimulationMode": "Console",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
+            "displayName": "Counter"
           },
           {
             "Id": "CounterDE1SoC",
-            "displayName": "Counter DE1SoC",
-            "SimulationMode": "DE1SoC",
-            "N": "50000000",
-            "Libraries": [],
-            "Viewers": []
+            "displayName": "Counter DE1SoC"
           }
         ]
       }
@@ -91,11 +65,7 @@
       },
       {
         "Id": "CounterBench",
-        "displayName": "Counter Bench",
-        "SimulationMode": "Wave",
-        "N": "2000",
-        "Libraries": [],
-        "Viewers": []
+        "displayName": "Counter Bench"
       }
     ]
   },
