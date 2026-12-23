@@ -1,0 +1,7 @@
+{
+  "howTo": "Type any char to display \n    \"Hello Novakod World!\"",
+  "SimulationMode": "Console",
+  "N": "50000000",
+  "Libraries": [],
+  "Viewers": []
+}

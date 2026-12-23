@@ -1,0 +1,11 @@
+{
+  "howTo": [
+    "Click RunN\n",
+    "Select WAVE tab to view waveforms\n",
+    "Click X for a larger window"
+  ],
+  "SimulationMode": "Wave",
+  "N": "2000",
+  "Libraries": [],
+  "Viewers": []
+}
