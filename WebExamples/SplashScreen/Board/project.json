@@ -3,8 +3,6 @@
     "Keys:     Load, Decr, Incr, Reset\n",
     "Switches: Set load value\n",
     "LEDs:     Counter binary value\n",
-    "Hex5-4-3: Load value\n",
-    "Hex2-1-0: Counter value"
   ],
   "SimulationMode": "DE1SoC",
   "N": "50000000",
